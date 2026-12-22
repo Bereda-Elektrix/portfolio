@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="CV Adriana Beredy: embedded i backend."
+    content="CV Adriana Beredy: Python, C/C++ i embedded Linux."
   />
   <title>Adrian Bereda | CV</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,12 +20,12 @@
   <div class="resume-shell">
     <header class="resume-hero">
       <div>
-        <p class="eyebrow">cv / embedded &amp; backend</p>
+        <p class="eyebrow">junior python developer / embedded linux</p>
         <h1>Adrian Bereda</h1>
         <p class="summary">
-          Inżynier elektronik i student systemów wbudowanych. Programuję
-          mikrokontrolery i sterowniki w C oraz backend w Pythonie i Javie. Szukam
-          pracy, w której mogę łączyć oprogramowanie ze sprzętem.
+          Piszę aplikacje w Pythonie i oprogramowanie wbudowane w C i C++. Wśród
+          moich projektów są interfejs graficzny do diagnostyki przez CAN,
+          sterownik dla Linuksa i model urządzenia PCI w QEMU.
         </p>
       </div>
 
@@ -41,7 +41,64 @@
 
     <main class="resume-grid">
       <section class="panel wide">
+        <h2>Doświadczenie</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Staż programistyczny, PIT-RADWAR</h3>
+            <p>2026-07 - obecnie</p>
+          </div>
+          <p>Projektuję i rozwijam aplikacje diagnostyczne w Pythonie. Implementuję również logikę cyfrową na układach FPGA.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Programowanie mikrokontrolerów w C/C++, Aplisens, Warszawa</h3>
+            <p>2023-07 - 2023-09</p>
+          </div>
+          <p>Pisałem i testowałem kod w C i C++ na mikrokontrolerach. Diagnozowałem błędy podczas pracy z urządzeniami.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Praktykant elektroniki, PZE Zielonka, Warszawa</h3>
+            <p>2019-03 - 2019-04</p>
+          </div>
+          <p>Montowałem i testowałem układy elektroniczne.</p>
+        </article>
+      </section>
+
+      <section class="panel wide">
         <h2>Projekty</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Aplikacja do diagnostyki radarów</h3>
+            <p>Python, Dear PyGui, CAN</p>
+          </div>
+          <p>Aplikacja komunikująca się z radarem przez magistralę CAN, z interfejsem graficznym w Dear PyGui. Kod nie jest publiczny.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Analizator widma w GNU Radio</h3>
+            <p>GNU Radio, ZCU102, ADRV9009</p>
+          </div>
+          <p>Odbiór i analiza sygnału z użyciem platformy ZCU102 i modułu radiowego ADRV9009.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Urządzenie PCI i sterownik dla Linuksa</h3>
+            <p>C, Linux, QEMU</p>
+          </div>
+          <p>Model urządzenia PCI w QEMU oraz sterownik i aplikacja użytkownika do komunikacji z nim.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Generowanie obrazu na FPGA</h3>
+            <p>FPGA, HDMI/DVI, ARM</p>
+          </div>
+          <p>Logika generowania obrazu i transmisji sygnału HDMI/DVI, zintegrowana z układem ARM.</p>
+        </article>
+      </section>
+
+      <section class="panel wide">
+        <h2>Projekty na GitHubie</h2>
         <article class="entry">
           <div class="entry-head">
             <h3><a href="https://github.com/Bereda-Elektrix/fpga" target="_blank" rel="noreferrer">Zynq UltraScale+: sterowniki Linux</a></h3>
@@ -87,29 +144,11 @@
       </section>
 
       <section class="panel">
-        <h2>Doświadczenie</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Aplisens, Warszawa</h3>
-            <p>2023-07 - 2023-09</p>
-          </div>
-          <p>Programowanie mikrokontrolerów w C++.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>PZE Zielonka, Warszawa</h3>
-            <p>2019-03 - 2019-04</p>
-          </div>
-          <p>Lutowanie elementów THT i SMD.</p>
-        </article>
-      </section>
-
-      <section class="panel">
         <h2>Wykształcenie</h2>
         <article class="entry">
           <div class="entry-head">
             <h3>Politechnika Warszawska</h3>
-            <p>2024-10 - obecnie</p>
+            <p>2024-10 - 2026-10</p>
           </div>
           <p>Elektronika: Systemy Wbudowane, studia magisterskie</p>
         </article>
@@ -118,23 +157,15 @@
             <h3>Politechnika Warszawska</h3>
             <p>2021-02 - 2024-09</p>
           </div>
-          <p>Elektronika: Informatyka i Elektronika w Medycynie, inżynier</p>
+          <p>Informatyka i Elektronika w Medycynie, studia inżynierskie</p>
         </article>
       </section>
 
       <section class="panel">
-        <h2>Umiejętności</h2>
-        <p><strong>Embedded:</strong> C, C++, STM32, ESP32, FPGA, Linux, I2C, SPI</p>
-        <p><strong>Backend:</strong> Python, Django, FastAPI, Java, Spring Boot, Vue.js, REST API, PostgreSQL, MySQL</p>
-        <p><strong>Sprzęt:</strong> projektowanie PCB (Altium Designer, KiCad), LTspice, oscyloskop, lutowanie SMD/THT</p>
-        <p><strong>Narzędzia:</strong> Git, Docker, MATLAB</p>
-      </section>
-
-      <section class="panel">
-        <h2>Języki i inne</h2>
-        <p>Angielski B2 (certyfikat ACERT, 2023)</p>
-        <p>Niemiecki B1</p>
-        <p>Prawo jazdy kat. B</p>
+        <h2>Technologie</h2>
+        <p>Python, C, C++, Linux, Docker, Git, Yocto Project, QEMU, Dear PyGui, GNU Radio, MATLAB, STM32, ESP32, FPGA, ZCU102, ADRV9009, CAN, UART, SPI, I2C</p>
+        <p><strong>Języki:</strong> angielski B2, niemiecki A2</p>
+        <p><strong>Dodatkowe:</strong> prawo jazdy kat. B</p>
       </section>
     </main>
 
