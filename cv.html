@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="CV Adriana Beredy - Junior Software Engineer, backend, cloud i embedded."
+    content="CV Adriana Beredy: embedded i backend."
   />
   <title>Adrian Bereda | CV</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,14 +20,12 @@
   <div class="resume-shell">
     <header class="resume-hero">
       <div>
-        <p class="eyebrow">resume / junior software engineer</p>
+        <p class="eyebrow">cv / embedded &amp; backend</p>
         <h1>Adrian Bereda</h1>
         <p class="summary">
-          Junior Software Engineer rozwijaj&#261;cy si&#281; w obszarze backendu,
-          aplikacji, cloud oraz system&oacute;w wbudowanych. Buduj&#281; projekty z
-          u&#380;yciem Pythona, Django, Fluttera i SQL, a dodatkowo rozwijam
-          kompetencje zwi&#261;zane z Dockerem, Kubernetesem, Linuxem i wdra&#380;aniem
-          aplikacji w nowoczesnych &#347;rodowiskach developerskich.
+          Inżynier elektronik i student systemów wbudowanych. Programuję
+          mikrokontrolery i sterowniki w C oraz backend w Pythonie i Javie. Szukam
+          pracy, w której mogę łączyć oprogramowanie ze sprzętem.
         </p>
       </div>
 
@@ -36,172 +34,107 @@
         <a href="https://github.com/Bereda-Elektrix" target="_blank" rel="noreferrer">
           github.com/Bereda-Elektrix
         </a>
-        <a href="Adrian_Bereda_CV.pdf" target="_blank" rel="noreferrer">Pobierz PDF</a>
-        <a href="index.html">Powr&oacute;t do portfolio</a>
+        <a class="no-print" href="Adrian_Bereda_CV.pdf" target="_blank" rel="noreferrer">Pobierz PDF</a>
+        <a class="no-print" href="index.html">Powr&oacute;t do portfolio</a>
       </div>
     </header>
 
     <main class="resume-grid">
-      <section class="panel">
-        <h2>Profil</h2>
-        <p>
-          Rozwijam si&#281; jako junior software engineer z naciskiem na backend,
-          modelowanie danych, integracje aplikacyjne oraz praktyczne podej&#347;cie do
-          wdra&#380;ania rozwi&#261;za&#324;. Dobrze odnajduj&#281; si&#281; tak&#380;e w projektach
-          embedded i technicznych, kt&oacute;re wymagaj&#261; samodzielnego rozwi&#261;zywania
-          problem&oacute;w i pracy blisko systemu.
-        </p>
-      </section>
-
-      <section class="panel">
-        <h2>Stack</h2>
-        <div class="chips">
-          <span>Python</span>
-          <span>Django</span>
-          <span>Flutter</span>
-          <span>SQL</span>
-          <span>Docker</span>
-          <span>Kubernetes</span>
-          <span>Cloud</span>
-          <span>Git</span>
-          <span>Linux</span>
-          <span>C</span>
-          <span>C++</span>
-          <span>MATLAB</span>
-        </div>
-      </section>
-
       <section class="panel wide">
-        <h2>Do&#347;wiadczenie</h2>
+        <h2>Projekty</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/fpga" target="_blank" rel="noreferrer">Zynq UltraScale+: sterowniki Linux</a></h3>
+            <p>C, Linux kernel, AXI, I2C, SPI, Buildroot, Python</p>
+          </div>
+          <p>Własne moduły jądra dla AXI IIC i AXI Quad SPI na płytce AXU2CGA, obsługa czujników oraz serwis TCP z wykresami na żywo. Projekt dwuosobowy.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/RASPBERRY-BACKEND" target="_blank" rel="noreferrer">Kamera termowizyjna i radar na Raspberry Pi</a></h3>
+            <p>Python, FastAPI, WebSocket, OpenCV, I2C, GPIO</p>
+          </div>
+          <p>Backend sterujący kamerą termowizyjną i radarem na serwach. Śledzi ciepły, poruszający się obiekt i wysyła obraz oraz pomiary na żywo.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/Dekoder_Morsea_stm32" target="_blank" rel="noreferrer">Dekoder kodu Morse'a</a></h3>
+            <p>C, STM32F411, HAL, SPI</p>
+          </div>
+          <p>Zamienia sygnały nadawane przyciskiem na znaki pokazywane na wyświetlaczu ST7735. Projekt dwuosobowy.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/Backend-application-in-Java-Spring-Boot" target="_blank" rel="noreferrer">Task Manager API</a></h3>
+            <p>Java 17, Spring Boot, PostgreSQL, JPA, JUnit, Docker Compose</p>
+          </div>
+          <p>REST API do zarządzania zadaniami z walidacją, obsługą błędów, testami i CI w GitHub Actions.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/listtodo-w-django" target="_blank" rel="noreferrer">ListToDo</a></h3>
+            <p>Python, Django, SQL, Docker</p>
+          </div>
+          <p>Aplikacja do zadań i projektów zespołowych. W czteroosobowym zespole: lista zadań z filtrami, kalendarz i zależności między projektami.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <h3><a href="https://github.com/Bereda-Elektrix/serwer_python" target="_blank" rel="noreferrer">Serwer pulsu</a></h3>
+            <p>Python, Flask, MQTT, HTTPS</p>
+          </div>
+          <p>Aplikacja webowa pokazująca zalogowanym użytkownikom puls odbierany na żywo przez MQTT. Projekt zespołowy.</p>
+        </article>
+      </section>
 
+      <section class="panel">
+        <h2>Doświadczenie</h2>
         <article class="entry">
           <div class="entry-head">
             <h3>Aplisens, Warszawa</h3>
             <p>2023-07 - 2023-09</p>
           </div>
-          <p class="entry-subtitle">Do&#347;wiadczenie techniczne</p>
-          <p>
-            Praca w technicznym &#347;rodowisku in&#380;ynierskim rozwijaj&#261;ca dok&#322;adno&#347;&#263;,
-            odpowiedzialno&#347;&#263; za rezultat oraz umiej&#281;tno&#347;&#263; analizy problem&oacute;w
-            w pracy z elektronik&#261; i procesami technicznymi.
-          </p>
+          <p>Programowanie mikrokontrolerów w C++.</p>
         </article>
-
         <article class="entry">
           <div class="entry-head">
             <h3>PZE Zielonka, Warszawa</h3>
             <p>2019-03 - 2019-04</p>
           </div>
-          <p class="entry-subtitle">Praktyka techniczna</p>
-          <p>
-            Wsparcie prac technicznych zwi&#261;zanych z elektronik&#261; i sprz&#281;tem,
-            buduj&#261;ce fundament pod p&oacute;&#378;niejsze projekty software i embedded.
-          </p>
-        </article>
-      </section>
-
-      <section class="panel wide">
-        <h2>Projekty</h2>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Dziennik Diabetyka</h3>
-            <p>Flutter / Python / SQL</p>
-          </div>
-          <p>
-            Projekt aplikacyjny rozwijany z my&#347;l&#261; o praktycznym wykorzystaniu,
-            skupiony na logice aplikacji, pracy z danymi i rozwijaniu czytelnej
-            struktury kodu.
-          </p>
-          <p>
-            Repozytorium:
-            <a href="https://github.com/Bereda-Elektrix/dziennik-diabetyka" target="_blank" rel="noreferrer">
-              github.com/Bereda-Elektrix/dziennik-diabetyka
-            </a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>ListTodo w Django</h3>
-            <p>Django / Python / SQL</p>
-          </div>
-          <p>
-            Aplikacja webowa do zarz&#261;dzania zadaniami, rozwijaj&#261;ca kompetencje
-            backendowe, modelowanie danych oraz prac&#281; z frameworkiem Django.
-          </p>
-          <p>
-            Repozytorium:
-            <a href="https://github.com/Bereda-Elektrix/listtodo-w-django" target="_blank" rel="noreferrer">
-              github.com/Bereda-Elektrix/listtodo-w-django
-            </a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>RAPSBERRY BACKEND</h3>
-            <p>Python / Docker / Kubernetes / Cloud</p>
-          </div>
-          <p>
-            Repozytorium backendowe rozwijaj&#261;ce kompetencje zwi&#261;zane z us&#322;ugami
-            serwerowymi, konteneryzacj&#261; i przygotowaniem aplikacji do nowoczesnych
-            &#347;rodowisk deploymentowych.
-          </p>
-          <p>
-            Repozytorium:
-            <a href="https://github.com/Bereda-Elektrix/RAPSBERRY-BACKEND" target="_blank" rel="noreferrer">
-              github.com/Bereda-Elektrix/RAPSBERRY-BACKEND
-            </a>
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Dekoder Morsea STM32</h3>
-            <p>C / Embedded / STM32</p>
-          </div>
-          <p>
-            Projekt embedded rozwijaj&#261;cy umiej&#281;tno&#347;ci programowania
-            mikrokontroler&oacute;w, debugowania i pracy z systemami bliskimi sprz&#281;towi.
-          </p>
-          <p>
-            Repozytorium:
-            <a href="https://github.com/Bereda-Elektrix/Dekoder_Morsea_stm32" target="_blank" rel="noreferrer">
-              github.com/Bereda-Elektrix/Dekoder_Morsea_stm32
-            </a>
-          </p>
+          <p>Lutowanie elementów THT i SMD.</p>
         </article>
       </section>
 
       <section class="panel">
-        <h2>Wykszta&#322;cenie</h2>
-
-        <article class="entry compact">
+        <h2>Wykształcenie</h2>
+        <article class="entry">
           <div class="entry-head">
-            <h3>Politechnika Warszawska, Warszawa</h3>
-            <p>2023-09 - obecnie</p>
+            <h3>Politechnika Warszawska</h3>
+            <p>2024-10 - obecnie</p>
           </div>
-          <p>Elektronika - Systemy Wbudowane, Magister</p>
+          <p>Elektronika: Systemy Wbudowane, studia magisterskie</p>
         </article>
-
-        <article class="entry compact">
+        <article class="entry">
           <div class="entry-head">
-            <h3>Politechnika Warszawska, Warszawa</h3>
+            <h3>Politechnika Warszawska</h3>
             <p>2021-02 - 2024-09</p>
           </div>
-          <p>Elektronika - Informatyka i Elektronika w Medycynie, In&#380;ynier</p>
+          <p>Elektronika: Informatyka i Elektronika w Medycynie, inżynier</p>
         </article>
       </section>
 
       <section class="panel">
-        <h2>Certyfikaty</h2>
+        <h2>Umiejętności</h2>
+        <p><strong>Embedded:</strong> C, C++, STM32, ESP32, FPGA, Linux, I2C, SPI</p>
+        <p><strong>Backend:</strong> Python, Django, FastAPI, Java, Spring Boot, Vue.js, REST API, PostgreSQL, MySQL</p>
+        <p><strong>Sprzęt:</strong> projektowanie PCB (Altium Designer, KiCad), LTspice, oscyloskop, lutowanie SMD/THT</p>
+        <p><strong>Narzędzia:</strong> Git, Docker, MATLAB</p>
+      </section>
 
-        <article class="entry compact">
-          <p>J&#281;zyk angielski - poziom B2, certyfikat ACERT</p>
-          <p>Programowanie mikrokontroler&oacute;w w C++</p>
-          <p>Lutowanie element&oacute;w THT oraz SMD</p>
-        </article>
+      <section class="panel">
+        <h2>Języki i inne</h2>
+        <p>Angielski B2 (certyfikat ACERT, 2023)</p>
+        <p>Niemiecki B1</p>
+        <p>Prawo jazdy kat. B</p>
       </section>
     </main>
 

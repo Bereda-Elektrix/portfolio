@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="Portfolio Adriana - junior software engineer, backend, cloud i embedded."
+    content="Portfolio Adriana Beredy: embedded i backend."
   />
   <title>Adrian Bereda | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,7 +21,7 @@
     <header class="hero">
       <p class="eyebrow">adrian.dev / portfolio</p>
       <h1>Adrian Bereda</h1>
-      <p class="hero-text">Junior Software Engineer | Backend, Cloud &amp; Embedded</p>
+      <p class="hero-text">Junior Embedded &amp; Backend Developer</p>
 
       <div class="links">
         <a href="https://github.com/Bereda-Elektrix" target="_blank" rel="noreferrer">GitHub</a>
@@ -34,25 +34,30 @@
       <section class="panel">
         <h2><span>&lt;about_me&gt;</span></h2>
         <p>
-          Jestem junior software engineerem rozwijaj&#261;cym aplikacje, backend oraz
-          rozwi&#261;zania techniczne z obszaru cloud i system&oacute;w wbudowanych.
-          Pracuj&#281; z Pythonem, Django, Flutterem, SQL oraz narz&#281;dziami
-          developerskimi zwi&#261;zanymi z Linuxem, Dockerem i Kubernetesem.
+          Studiuję systemy wbudowane na Politechnice Warszawskiej. Programuję
+          mikrokontrolery i sterowniki w C, a w Pythonie i Javie buduję backend,
+          także taki, który współpracuje ze sprzętem.
         </p>
       </section>
 
       <section class="panel">
         <h2><span>stack[]</span></h2>
         <div class="skills">
+          <span>C</span>
+          <span>C++</span>
           <span>Python</span>
+          <span>Java</span>
+          <span>STM32</span>
+          <span>ESP32</span>
+          <span>FPGA</span>
+          <span>Linux</span>
+          <span>I2C / SPI</span>
           <span>Django</span>
-          <span>Flutter</span>
+          <span>FastAPI</span>
+          <span>Spring Boot</span>
+          <span>REST API</span>
           <span>SQL</span>
           <span>Docker</span>
-          <span>Kubernetes</span>
-          <span>Cloud</span>
-          <span>C</span>
-          <span>Linux</span>
           <span>Git</span>
         </div>
       </section>
@@ -62,45 +67,24 @@
 
         <article class="project">
           <div class="project-top">
-            <p class="project-tag">mobile app</p>
-            <h3>Dziennik Diabetyka</h3>
+            <p class="project-tag">embedded / linux</p>
+            <h3>Zynq UltraScale+: sterowniki Linux</h3>
           </div>
-          <p>
-            Projekt aplikacyjny rozwijany w kierunku praktycznego produktu z naciskiem
-            na logik&#281; aplikacji, czytelny kod i prac&#281; z danymi.
-          </p>
-          <p><strong>Technologie:</strong> Flutter, Python, SQL</p>
-          <a href="https://github.com/Bereda-Elektrix/dziennik-diabetyka" target="_blank" rel="noreferrer">
+          <p>Własne moduły jądra dla AXI IIC i AXI Quad SPI na płytce AXU2CGA, obsługa czujników oraz serwis TCP z wykresami na żywo. Projekt dwuosobowy.</p>
+          <p><strong>Technologie:</strong> C, Linux kernel, AXI, I2C, SPI, Buildroot, Python</p>
+          <a href="https://github.com/Bereda-Elektrix/fpga" target="_blank" rel="noreferrer">
             Zobacz na GitHubie
           </a>
         </article>
 
         <article class="project">
           <div class="project-top">
-            <p class="project-tag">backend / web</p>
-            <h3>ListTodo w Django</h3>
+            <p class="project-tag">embedded / backend</p>
+            <h3>Kamera termowizyjna i radar na Raspberry Pi</h3>
           </div>
-          <p>
-            Aplikacja webowa do zarz&#261;dzania zadaniami, rozwijaj&#261;ca kompetencje w
-            budowie backendu, modelowaniu danych i pracy z frameworkiem Django.
-          </p>
-          <p><strong>Technologie:</strong> Django, Python, SQL</p>
-          <a href="https://github.com/Bereda-Elektrix/listtodo-w-django" target="_blank" rel="noreferrer">
-            Zobacz na GitHubie
-          </a>
-        </article>
-
-        <article class="project">
-          <div class="project-top">
-            <p class="project-tag">backend / cloud</p>
-            <h3>RAPSBERRY BACKEND</h3>
-          </div>
-          <p>
-            Repozytorium backendowe ukierunkowane na rozw&oacute;j us&#322;ug serwerowych i
-            przygotowanie pod nowoczesne &#347;rodowiska deploymentowe.
-          </p>
-          <p><strong>Technologie:</strong> Python, Docker, Kubernetes, Cloud</p>
-          <a href="https://github.com/Bereda-Elektrix/RAPSBERRY-BACKEND" target="_blank" rel="noreferrer">
+          <p>Backend sterujący kamerą termowizyjną i radarem na serwach. Śledzi ciepły, poruszający się obiekt i wysyła obraz oraz pomiary na żywo.</p>
+          <p><strong>Technologie:</strong> Python, FastAPI, WebSocket, OpenCV, I2C, GPIO</p>
+          <a href="https://github.com/Bereda-Elektrix/RASPBERRY-BACKEND" target="_blank" rel="noreferrer">
             Zobacz na GitHubie
           </a>
         </article>
@@ -108,14 +92,47 @@
         <article class="project">
           <div class="project-top">
             <p class="project-tag">embedded / stm32</p>
-            <h3>Dekoder Morsea STM32</h3>
+            <h3>Dekoder kodu Morse'a</h3>
           </div>
-          <p>
-            Projekt embedded rozwijaj&#261;cy umiej&#281;tno&#347;ci niskopoziomowego
-            programowania, pracy z mikrokontrolerami i debugowania.
-          </p>
-          <p><strong>Technologie:</strong> C, STM32, Embedded Systems</p>
+          <p>Zamienia sygnały nadawane przyciskiem na znaki pokazywane na wyświetlaczu ST7735. Projekt dwuosobowy.</p>
+          <p><strong>Technologie:</strong> C, STM32F411, HAL, SPI</p>
           <a href="https://github.com/Bereda-Elektrix/Dekoder_Morsea_stm32" target="_blank" rel="noreferrer">
+            Zobacz na GitHubie
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-top">
+            <p class="project-tag">backend / java</p>
+            <h3>Task Manager API</h3>
+          </div>
+          <p>REST API do zarządzania zadaniami z walidacją, obsługą błędów, testami i CI w GitHub Actions.</p>
+          <p><strong>Technologie:</strong> Java 17, Spring Boot, PostgreSQL, JPA, JUnit, Docker Compose</p>
+          <a href="https://github.com/Bereda-Elektrix/Backend-application-in-Java-Spring-Boot" target="_blank" rel="noreferrer">
+            Zobacz na GitHubie
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-top">
+            <p class="project-tag">backend / web</p>
+            <h3>ListToDo</h3>
+          </div>
+          <p>Aplikacja do zadań i projektów zespołowych. W czteroosobowym zespole: lista zadań z filtrami, kalendarz i zależności między projektami.</p>
+          <p><strong>Technologie:</strong> Python, Django, SQL, Docker</p>
+          <a href="https://github.com/Bereda-Elektrix/listtodo-w-django" target="_blank" rel="noreferrer">
+            Zobacz na GitHubie
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-top">
+            <p class="project-tag">backend / iot</p>
+            <h3>Serwer pulsu</h3>
+          </div>
+          <p>Aplikacja webowa pokazująca zalogowanym użytkownikom puls odbierany na żywo przez MQTT. Projekt zespołowy.</p>
+          <p><strong>Technologie:</strong> Python, Flask, MQTT, HTTPS</p>
+          <a href="https://github.com/Bereda-Elektrix/serwer_python" target="_blank" rel="noreferrer">
             Zobacz na GitHubie
           </a>
         </article>
